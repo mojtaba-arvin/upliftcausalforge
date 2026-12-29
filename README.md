@@ -1,4 +1,37 @@
-# GitHub Repository Bootstrap
+# UpliftCausalForge
+
+**Status: candidate shared capability — product implementation and release readiness are deferred.**
+
+UpliftCausalForge is the proposed canonical home for reusable experimentation and causal-incrementality primitives: experiment registries, reproducible assignment and holdouts, uplift/lift measurement, causal reporting, and net-value comparisons.
+
+**Distribution principle: PACKAGE/EXTEND first.** Prefer versioned libraries, SDKs, adapters, and stable contracts consumed inside product-owned workflows. Consumers own intervention policies, eligibility rules, customer contact, and consequential domain decisions. Do not create a standalone hosted experimentation service unless independent deployment/versioning is justified by confirmed consumer needs.
+
+This repository is a prepared engineering foundation only. It does not currently assign experiments, manage holdouts, estimate uplift, produce causal reports, or recommend interventions. No confirmed consumer adoption, production experiment registry, permissioned dataset, benchmark, or validated estimand catalogue is connected.
+
+## Ownership and consumer boundaries
+
+- Consumers own intervention policy, treatment selection, eligibility, and execution.
+- UpliftCausalForge may provide reusable experiment assignment, measurement, and analysis primitives.
+- Planning consumer mappings are not confirmed adopters.
+- No consumer integration or data source is assumed available until its maintainer, contract, version, permissions, and operational status are verified.
+
+## Readiness gates
+
+Implementation and release remain deferred until:
+- A canonical accountable maintainer and support commitment are named.
+- At least two actual consumers confirm the shared capability and requirements.
+- Versioned contracts define experiment assignment, randomization, holdouts, exposure, contamination, estimands, attribution windows, and result schemas.
+- Supported runtimes, dependency policy, compatibility, deprecation, and reproducibility strategy are approved.
+- Consumer-facing conformance fixtures cover sample-ratio mismatch, interference, missing exposure, delayed outcomes, multiple testing, and invalid attribution.
+- Causal assumptions, observational limitations, uncertainty, confidence intervals, heterogeneous effects, and sensitivity analysis are explicit.
+- Data rights, privacy, tenant isolation, consent/purpose, retention/deletion, and audit are documented.
+- Evidence demonstrates that package/SDK/adapter is the smallest suitable distribution form.
+
+**Naming status:** UpliftCausalForge is a provisional planning identity, not trademark-cleared.
+
+Do not claim causal validity, revenue uplift, or customer impact without appropriate experimental evidence. No customer-level intervention policy or hosted service is implemented or verified.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
